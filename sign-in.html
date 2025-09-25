@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>linkedin: Log in or Sign Up</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: sans-serif;
+      }
+      nav img {
+        width: 10%;
+        padding: 20px 0 0 30px;
+      }
+      main {
+        margin: 0 auto;
+        width: 380px;
+        box-shadow: 0 24px 48px rgba(0, 0, 0, 0.075);
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        padding: 30px 0 0 20px;
+        gap: 50px;
+        height: 570px;
+      }
+      .btn--1 {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        justify-content: center;
+      }
+      .btn--2 {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        justify-content: center;
+      }
+      .btn--2 {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        justify-content: center;
+      }
+      .btn--1 img {
+        width: 10%;
+      }
+      .btn--2 img {
+        width: 10%;
+      }
+      .form-div-one {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .form-div-one span {
+        font-size: 36px;
+        font-weight: 200;
+      }
+      .form-div-two {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      .input {
+        width: 90%;
+        border: 1px solid #0a66c2;
+        border-radius: 5px;
+        padding: 20px;
+      }
+      /* .middle-div {
+      }
+      .middle-text {
+        text-align: center;
+      } */
+      .checkbox {
+        width: 15%;
+      }
+      .btn--1:link,
+      .btn--1:visited {
+        color: #111;
+        font-size: 16px;
+        padding: 6px 24px;
+        width: 90%;
+        border-radius: 30px;
+        text-decoration: none;
+        text-align: center;
+        border: 1px solid #000;
+        transition: all 0.3s;
+      }
+      .btn--2:link,
+      .btn--2:visited {
+        color: #111;
+        font-size: 16px;
+        padding: 6px 24px;
+        width: 90%;
+        border-radius: 30px;
+        text-decoration: none;
+        text-align: center;
+        border: 1px solid #000;
+        transition: all 0.3s;
+      }
+      .btn--1:hover,
+      .btn--1:active,
+      .btn--2:hover,
+      .btn--2:active {
+        background-color: #f2f2f2;
+      }
+      .btn--3:link,
+      .btn--3:visited {
+        text-decoration: none;
+        padding: 16px 8px;
+        font-size: 18px;
+        width: 90%;
+        color: #fff;
+        background-color: #1a73e8;
+        border-radius: 30px;
+        transition: all 0.3s;
+        text-align: center;
+      }
+      .btn--3:hover,
+      .btn--3:active {
+        background-color: #0d3a74;
+      }
+      .forget-password:link,
+      .forget-password:visited {
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: 400;
+        color: #0a66c2;
+        transition: all 0.3s;
+      }
+      .forget-password:hover,
+      .forget-password:active {
+        text-decoration: underline;
+      }
+      .box {
+        display: flex;
+        width: 60%;
+      }
+      .box span {
+        font-size: 18px;
+      }
+      .link {
+        display: flex;
+        justify-content: center;
+        padding: 30px 0 30px 0;
+      }
+      .link p {
+        text-align: center;
+        font-size: 18px;
+      }
+      .link a:link,
+      .link a:visited {
+        font-size: 18px;
+        text-decoration: none;
+        color: #0a66c2;
+        transition: all 0.3s;
+      }
+      .link a:hover,
+      .link a:active {
+        text-decoration: underline;
+        background-color: #488fed;
+        border-radius: 30px;
+        padding: 10px;
+      }
+      footer img {
+        width: 5%;
+        filter: grayscale(1);
+      }
+      footer {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        padding: 8px;
+        cursor: pointer;
+        background-color: #fff;
+      }
+      footer div {
+        display: flex;
+        gap: 10px;
+      }
+      footer div p {
+        font-size: 13px;
+        color: #777;
+      }
+
+      footer div p:last-child {
+        display: flex;
+        align-items: center;
+        font-size: 13px;
+        color: #777;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <img
+        class="body-img"
+        src="https://logos-world.net/wp-content/uploads/2020/05/Linkedin-Logo.png"
+        alt=""
+      />
+    </nav>
+    <main>
+      <form action="">
+        <div class="form-div-one">
+          <span>Sign in</span>
+          <a href="#" class="btn--1">
+            <img
+              src="https://th.bing.com/th/id/R.0fa3fe04edf6c0202970f2088edea9e7?rik=joOK76LOMJlBPw&riu=http%3a%2f%2fpluspng.com%2fimg-png%2fgoogle-logo-png-open-2000.png&ehk=0PJJlqaIxYmJ9eOIp9mYVPA4KwkGo5Zob552JPltDMw%3d&risl=&pid=ImgRaw&r=0"
+              alt=""
+            />Continue with Google</a
+          >
+          <a href="#" class="btn--2"
+            ><img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQO-3RoJXmFB15meZxcKQbSRzStgnkdkj1uvxTP8Sgsdmpv-xg&s"
+              alt=""
+            />Sign in with Apple</a
+          >
+          <!-- <div class="middle-div">
+            <p class="middle-text">or</p>
+          </div> -->
+        </div>
+        <div class="form-div-two">
+          <div>
+            <input
+              type="email"
+              class="input"
+              placeholder="Email address or phone"
+              autofocus
+            />
+          </div>
+          <div>
+            <input type="password" class="input" placeholder="Password" />
+          </div>
+          <div>
+            <a href="#" class="forget-password">Forget password?</a>
+          </div>
+          <div class="box">
+            <input type="checkbox" class="checkbox" />
+            <span>keep me logged in</span>
+          </div>
+          <!-- <div class="sign-in-container"> -->
+          <a href="#" class="btn--3">Sign in</a>
+          <!-- </div> -->
+        </div>
+      </form>
+    </main>
+    <div class="link">
+      <p>New to LinkedIn <a href="#">Join now</a></p>
+    </div>
+    <footer>
+      <img src="https://logos-world.net/wp-content/uploads/2020/05/Linkedin-Logo.png" alt="" />
+      <p>&copy;2025</p>
+      <div>
+        <p>About</p>
+        <p>Accessibility</p>
+        <p>User Agreement</p>
+        <p>Privacy Policy</p>
+        <p>Cookie Policy</p>
+        <p>Copyright Policy</p>
+        <p>Brand Policy</p>
+        <p>Guest Controls</p>
+        <p>Community Guidelines</p>
+        <p>
+          Languages<svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#000000"
+          >
+            <path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z" />
+          </svg>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
